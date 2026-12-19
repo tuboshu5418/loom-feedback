@@ -2,8 +2,3 @@
 
 > 由 Loom 设置 → 关于 → 问题反馈 上传；每个用户名一段（A、B 是不同用户名，不是固定字段）。
 
-Loom自测:
-Loom 3.3.12 feedback draft retry selftest 214711
-
-Loom自测:
-Loom 3.3.12 feedback upload selftest 214711
